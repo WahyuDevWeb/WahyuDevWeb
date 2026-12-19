@@ -79,4 +79,4 @@ Growing from Lampung to contribute to global technology, one project at a time.
 
 <p align="center"><sub>Wahyu Ramadhan · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=wahyudevweb">GitSkins</a></sub></p>
 
-![Snake animation](https://github.com/WahyuDevW/WahyuDevWeb/blob/main/snake.svg)
+![Snake animation](https://raw.githubusercontent.com/WahyuDevWeb/WahyuDevWeb/output/snake-green.svg)
